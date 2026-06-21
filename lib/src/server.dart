@@ -32,20 +32,19 @@ class LocalServer {
         case '/manifest.json':
           request.response.write(
             jsonEncode({
-              {
-                "id": "com.gabrielmello.teste",
-                "version": "1.0.0",
-                "name": "Meu Addon",
-                "description": "Addon de testes",
-                "logo": "https://placehold.co/256x256/png",
-                "background": "https://placehold.co/1280x720/png",
-                "resources": ["stream"],
-                "types": ["movie", "series"],
-                "idPrefixes": ["tt"],
-                "behaviorHints": {
-                  "configurable": false,
-                  "configurationRequired": false,
-                },
+              "id": "com.gabrielmello.teste",
+              "version": "1.0.0",
+              "name": "Meu Addon",
+              "description": "Addon de testes",
+              "logo": "https://placehold.co/256x256/png",
+              "background": "https://placehold.co/1280x720/png",
+              "resources": ["stream"],
+              "types": ["movie", "series"],
+              "idPrefixes": ["tt"],
+              "catalogs": [],
+              "behaviorHints": {
+                "configurable": false,
+                "configurationRequired": false,
               },
             }),
           );
